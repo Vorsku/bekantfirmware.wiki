@@ -1,3 +1,5 @@
+![Installation materials](images/installation_materials.png)
+
 ## Download
 
 The firmware image .hex file is on the [releases page](https://github.com/ivanwick/bekantfirmware/releases/). The guides below show how to dump a backup of the OEM firmware before flashing the new firmware.
