@@ -6,6 +6,8 @@ The firmware image .hex file is on the [releases page](https://github.com/ivanwi
 
 ## Physical connection
 
+Disconnect the BEKANT desk from power and unplug the BEKANT controller from the legs.
+
 Remove the back cover of the BEKANT control box to expose the ICSP pins on the circuitboard.
 
 ![Back of board](images/board_in_case.jpg)
@@ -21,7 +23,7 @@ Write the new firmware with an ICSP programming device such as the PICkit 2 or P
 
 ## Test new firmware
 
-Clear the path of the desk and be ready to cut power to the desk. Plug the BEKANT controller back into the desk legs.
+Clear the path of the desk. Plug the BEKANT controller back into the legs, then reconnect the BEKANT desk to power. Be ready to cut power in case of a malfunction.
 
 With no input, the desk should not move.
 
