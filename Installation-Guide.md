@@ -17,7 +17,7 @@ ICSP stands for In-Circuit Serial Programming, which means we will flash the mic
 Write the new firmware with an ICSP programming device such as the PICkit 2 or PICkit 3:
 
 - [[PICkit 2 programmer with PICkit 2 for Windows or pk2cmd on Linux|PICkit2]]
-- [[PICkit 3 programmer and MPLAB IPE on Linux|PICkit3]]
+- [[PICkit 3 programmer and MPLAB IPE|PICkit3]]
 
 ## Test new firmware
 
