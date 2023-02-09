@@ -1,6 +1,6 @@
 # BEKANT Firmware
 
-![Position memory diagram](images/diagram.png)
+![Position memory diagram](images/desk_diagram.svg)
 
 Control firmware for IKEA BEKANT adjustable-height desk with lower and upper memory positions. Can be flashed onto the OEM controller, without changing any hardware.
 

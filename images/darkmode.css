@@ -1,0 +1,16 @@
+
+/* https://rigtorp.se/notes/dark-mode-svg/ */
+
+@media (prefers-color-scheme: dark)
+{
+    [stroke="#000"] { stroke: #fff; }
+/*
+    :root { --background-color: #1f1f1f; --text-color: #e3e3e3;}
+    [stroke="rgb(0,0,0)"] { stroke: var(--text-color); }
+    [stroke="rgb(255,255,255)"] { stroke: var(--dark-color); }
+    [fill="rgb(0,0,0)"] { fill: var(--text-color); }
+    [fill="rgb(221,221,221)"] { fill: var(--background-color); }
+    [fill="rgb(255,255,255)"] { fill: var(--background-color); }
+*/
+}
+

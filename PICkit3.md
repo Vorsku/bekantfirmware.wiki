@@ -26,7 +26,7 @@ Then Logout logout from the Advanced Mode
 
 5 wires/pins must be connected between the board and the programmer.
 
-![Diagram of connection](images/icsp_connection_diagram.png)
+![Diagram of connection](images/icsp_connection_diagram.svg)
 
 Spacing of these holes is standard pitch that matches the PICkit pins. I was able to connect without any soldering by plugging a long pin header into the programmer and leaning it inside the holes enough to make contact.
 

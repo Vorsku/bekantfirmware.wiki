@@ -1,4 +1,4 @@
-![Installation materials](images/installation_materials.png)
+![Installation materials](images/installation_materials.svg)
 
 ## Download
 
