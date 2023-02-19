@@ -32,6 +32,10 @@ Try the OEM control gestures:
 - Hold <kbd>▽</kbd> to move down, release to stop
 
 Try new position memory gestures:
+
+> :information_source:
+> In the gestures below, "+" means press the first button, and while holding it, press the second button, then release both. Just like <kbd>Ctrl</kbd> + <kbd>X</kbd>.
+
 - <kbd>△</kbd> + <kbd>▽</kbd>, then release to move to upper position (default about 110cm)
 - <kbd>▽</kbd> + <kbd>△</kbd>, then release to move to lower position (default about 70cm)
 
